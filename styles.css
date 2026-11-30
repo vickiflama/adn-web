@@ -727,3 +727,8 @@ body { overflow-x: clip; }
 .route__map { height: 330px; margin-top: 64px; }
 .route__line { inset: 44px 0; height: calc(100% - 88px); }
 @media (max-width: 720px) { #reparto { margin-top: 64px; } .route__map { height: 270px; margin-top: 40px; } .route__line { inset: 40px 0; height: calc(100% - 80px); } }
+
+/* Zona de reparto: bajada debajo del título */
+.route__head { flex-wrap: wrap; row-gap: 18px; }
+.route__lead { flex-basis: 100%; margin-top: 4px; font-size: 19px; color: #c9cdf5; max-width: 560px; }
+@media (max-width: 720px) { .route__lead { font-size: 17px; } }
