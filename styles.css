@@ -642,3 +642,19 @@ body { overflow-x: clip; }
 .hero__actions { justify-content: center; }
 .hero__side::after { background: rgba(13,15,40,.68); }
 .hero h1 .hero__soft { font-style: italic; font-weight: 500; }
+
+/* Encabezado transparente sobre el video */
+.header { position: absolute; top: 0; left: 0; right: 0; margin-inline: auto; z-index: 10; }
+.header::before { display: none; }
+.hero { padding-top: 160px; }
+.nav-toggle { color: #fff; border-color: rgba(255,255,255,.8); background: transparent; }
+@media (min-width: 901px) {
+  .nav a:not(.btn) { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+  .nav a:not(.btn):hover { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
+  .header .btn { border: 1.5px solid #fff; transition: background .2s, color .2s; }
+  .header .btn--ghost { background: transparent; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+  .header .btn--ghost:hover { background: #fff; color: var(--blue); text-shadow: none; border-color: #fff; }
+  .header .btn--primary { background: #fff; color: var(--blue); }
+  .header .btn--primary:hover { background: transparent; color: #fff; }
+}
+@media (max-width: 720px) { .hero { padding-top: 130px; } }
