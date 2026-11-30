@@ -721,3 +721,9 @@ body { overflow-x: clip; }
   .route__town--home { font-size: 12px; }
   .route__btn { width: 100%; justify-content: center; }
 }
+
+/* Más aire alrededor de la zona de reparto */
+#reparto { margin-top: 96px; }
+.route__map { height: 330px; margin-top: 64px; }
+.route__line { inset: 44px 0; height: calc(100% - 88px); }
+@media (max-width: 720px) { #reparto { margin-top: 64px; } .route__map { height: 270px; margin-top: 40px; } .route__line { inset: 40px 0; height: calc(100% - 80px); } }
