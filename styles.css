@@ -693,3 +693,31 @@ body { overflow-x: clip; }
 .brand-gallery__thumb[aria-pressed="true"] { border-color: var(--blue); opacity: 1; }
 .brand-card__media img { transition: opacity .3s; }
 @media (max-width: 720px) { .brand-card__logo { height: 56px; } .brand-gallery { gap: 6px; } }
+
+/* Zona de reparto: recorrido */
+.route { background: #1d1f5e; color: #fff; padding-block: 96px; position: relative; overflow: hidden; }
+.route__head { display: flex; align-items: center; gap: 40px; }
+.route__logo { width: 170px; height: auto; flex: none; }
+.route__title { font-family: var(--font-display); font-weight: 800; font-size: clamp(34px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.02em; }
+.route__title em { display: block; font-style: italic; font-weight: 500; color: #c9cdf5; }
+.route__map { position: relative; margin-top: 64px; height: 300px; }
+.route__line { position: absolute; inset: 20px 0; width: 100%; height: calc(100% - 40px); }
+.route__dash { animation: route-move 1.6s linear infinite; }
+@keyframes route-move { to { stroke-dashoffset: -26; } }
+.route__town { position: absolute; transform: translate(-50%, -50%); background: #fff; color: #1d1f5e; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 6px; white-space: nowrap; box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+.route__town--home { background: var(--blue); color: #fff; border: 1.5px solid #8f93e6; font-size: 14px; padding: 7px 14px; }
+.route__foot { margin-top: 48px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.route__note { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #c9cdf5; font-size: 15px; }
+.route__btn { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #1d1f5e; font-weight: 700; font-size: 16px; padding: 16px 28px; border-radius: 999px; border: 0; cursor: pointer; transition: transform .2s, background .2s; }
+.route__btn:hover { background: #eceefa; transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .route__dash { animation: none; } }
+@media (max-width: 720px) {
+  .route { padding-block: 64px; }
+  .route__head { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .route__logo { width: 120px; }
+  .route__map { height: 230px; margin-top: 36px; }
+  .route__line { inset: 30px 0; height: calc(100% - 60px); }
+  .route__town { font-size: 11px; padding: 4px 8px; }
+  .route__town--home { font-size: 12px; }
+  .route__btn { width: 100%; justify-content: center; }
+}

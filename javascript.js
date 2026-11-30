@@ -398,3 +398,10 @@ function closeNav() {
 g.addEventListener('click',function(e){var b=e.target.closest('.brand-gallery__thumb');if(!b)return;
 g.querySelectorAll('.brand-gallery__thumb').forEach(function(t){t.setAttribute('aria-pressed',t===b?'true':'false')});
 main.style.opacity=0;setTimeout(function(){main.src=b.dataset.src;main.alt=b.dataset.alt;main.style.opacity=1},150);});})();
+
+// Zona de reparto: los camiones mantienen su forma aunque el recorrido se estire
+(function(){var svg=document.querySelector('.route__line');if(!svg)return;var bodies=svg.querySelectorAll('.route__truck-body');
+function fit(){var r=svg.getBoundingClientRect();if(!r.width)return;var sx=r.width/1000,sy=r.height/260,m=Math.min(sx,sy),k=window.innerWidth<720?1.7:1.4;
+bodies.forEach(function(b){var f=b.classList.contains('route__truck-body--rev')?-1:1;b.setAttribute('transform','scale('+(f*k*m/sx)+' '+(k*m/sy)+')');});}
+fit();window.addEventListener('resize',fit);
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches&&svg.pauseAnimations){svg.pauseAnimations();svg.setCurrentTime(7.5);}})();
