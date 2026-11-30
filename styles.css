@@ -677,3 +677,8 @@ body { overflow-x: clip; }
   .stats-ticker__item strong { font-size: 28px; }
   .stats-ticker__item::after { margin-left: 40px; }
 }
+
+/* Redes de Soda Forlin */
+.brand-social { display: flex; align-items: center; gap: 10px; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line-soft); }
+.brand-social__link { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid var(--blue); color: var(--blue); transition: background .2s, color .2s; }
+.brand-social__link:hover { background: var(--blue); color: #fff; }
