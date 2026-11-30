@@ -732,7 +732,3 @@ body { overflow-x: clip; }
 .route__head { flex-wrap: wrap; row-gap: 18px; }
 .route__lead { flex-basis: 100%; margin-top: 4px; font-size: 19px; color: #c9cdf5; max-width: 560px; }
 @media (max-width: 720px) { .route__lead { font-size: 17px; } }
-
-/* Zona de reparto: nota con link a WhatsApp */
-.route__note { font-family: inherit; color: #c9cdf5; font-size: 16px; }
-.route__note a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
