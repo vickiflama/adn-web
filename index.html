@@ -32,9 +32,9 @@
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-    <link rel="stylesheet" href="styles.css?v=22">
+    <link rel="stylesheet" href="styles.css?v=23">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
-    <script src="javascript.js?v=8" defer></script>
+    <script src="javascript.js?v=9" defer></script>
     <link rel="canonical" href="https://alimentosdelnea.com.ar/">
 <script type="application/ld+json">
 {
@@ -190,11 +190,21 @@
                 <div class="brand-card__media"><img src="img/sodas-forlin.jpg"
                         alt="Sodas Forlin de 1,5 litros en bolsones"></div>
                 <div class="brand-card__body">
-                    <span class="badge">Marca propia de ADN</span>
-                    <div class="logo-slot"><img src="img/forlin.png" alt="Forlin — Tradición con fuerza, 1955"></div>
+                    <div class="brand-card__top">
+                        <span class="badge">Marca propia de ADN</span>
+                        <img class="brand-card__logo" src="img/forlin.png" alt="Forlin — Tradición con fuerza, 1955">
+                    </div>
                     <h3>Soda Forlin</h3>
                     <p>Una marca con tradición desde 1955. La soda que tus clientes ya reconocen, con el respaldo
                         directo de quien la distribuye.</p>
+                    <div class="brand-gallery" aria-label="Fotos de Soda Forlin">
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="true" data-src="img/sodas-forlin.jpg" data-alt="Sodas Forlin de 1,5 litros en bolsones" aria-label="Ver foto 1"><img src="img/sodas-forlin.jpg" alt="" loading="lazy"></button>
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="false" data-src="img/forlin-1.jpg" data-alt="Soda Forlin con limones y hielo" aria-label="Ver foto 2"><img src="img/forlin-1.jpg" alt="" loading="lazy"></button>
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="false" data-src="img/forlin-2.jpg" data-alt="Soda Forlin con vasos de limón" aria-label="Ver foto 3"><img src="img/forlin-2.jpg" alt="" loading="lazy"></button>
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="false" data-src="img/forlin-3.jpg" data-alt="Botella de Soda Forlin de 1,5 litros" aria-label="Ver foto 4"><img src="img/forlin-3.jpg" alt="" loading="lazy"></button>
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="false" data-src="img/forlin-4.jpg" data-alt="Soda Forlin servida en la mesa" aria-label="Ver foto 5"><img src="img/forlin-4.jpg" alt="" loading="lazy"></button>
+                        <button class="brand-gallery__thumb" type="button" aria-pressed="false" data-src="img/forlin-5.jpg" data-alt="Soda Forlin acompañando una comida" aria-label="Ver foto 6"><img src="img/forlin-5.jpg" alt="" loading="lazy"></button>
+                    </div>
                     <a class="link-arrow"
                         href="https://wa.me/5493482707222?text=Hola%2C%20quiero%20la%20lista%20de%20precios%20de%20Soda%20Forlin"
                         target="_blank" rel="noopener">Pedir lista de precios

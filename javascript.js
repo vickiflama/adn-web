@@ -392,3 +392,9 @@ function closeNav() {
     video.load();
   });
 })();
+
+// Galería de Soda Forlin: la miniatura elegida pasa a la foto grande
+(function(){var g=document.querySelector('.brand-gallery');if(!g)return;var main=g.closest('.brand-card').querySelector('.brand-card__media img');
+g.addEventListener('click',function(e){var b=e.target.closest('.brand-gallery__thumb');if(!b)return;
+g.querySelectorAll('.brand-gallery__thumb').forEach(function(t){t.setAttribute('aria-pressed',t===b?'true':'false')});
+main.style.opacity=0;setTimeout(function(){main.src=b.dataset.src;main.alt=b.dataset.alt;main.style.opacity=1},150);});})();
