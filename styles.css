@@ -732,3 +732,7 @@ body { overflow-x: clip; }
 .route__head { flex-wrap: wrap; row-gap: 18px; }
 .route__lead { flex-basis: 100%; margin-top: 4px; font-size: 19px; color: #c9cdf5; max-width: 560px; }
 @media (max-width: 720px) { .route__lead { font-size: 17px; } }
+
+/* Inicio: botón de WhatsApp */
+.btn--wa { display: inline-flex; align-items: center; }
+.btn--wa svg { margin-right: 8px; flex: none; }
