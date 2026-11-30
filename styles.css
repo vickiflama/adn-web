@@ -658,3 +658,22 @@ body { overflow-x: clip; }
   .header .btn--primary:hover { background: transparent; color: #fff; }
 }
 @media (max-width: 720px) { .hero { padding-top: 130px; } }
+
+/* Cifras en una tira en movimiento */
+.stats-band { padding-block: 34px; }
+.stats-ticker { overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.stats-ticker__track { display: flex; width: max-content; animation: stats-ticker 40s linear infinite; }
+.stats-ticker__group { display: flex; align-items: center; }
+.stats-ticker__item { display: flex; align-items: baseline; gap: 12px; padding-inline: 36px; white-space: nowrap; color: #4a4e66; font-size: 18px; }
+.stats-ticker__item strong { color: var(--blue); font-size: 36px; font-weight: 800; letter-spacing: -0.02em; }
+.stats-ticker__item::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #e3242b; align-self: center; margin-left: 72px; }
+.stats-ticker:hover .stats-ticker__track { animation-play-state: paused; }
+@keyframes stats-ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .stats-ticker__track { animation: none; } }
+@media (max-width: 720px) {
+  .stats-ticker__item { font-size: 16px; padding-inline: 20px; }
+  .stats-ticker__item strong { font-size: 28px; }
+  .stats-ticker__item::after { margin-left: 40px; }
+}
